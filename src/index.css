@@ -1,0 +1,72 @@
+*{
+  box-sizing: border-box;
+}
+.container{
+  padding: 16px;
+}
+.editor{
+  display: flex;
+  align-items: center;
+   justify-content: space-between;
+  input{
+    width: calc(100% - 48px);
+    height: 32px;
+    padding: 4px;
+    border: 1px solid rgb(160, 160, 160);
+  }
+  .btn{
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   background-color: #0a4f7e;
+   color: #fff;
+  }
+}
+
+.task-item{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  margin-bottom: 8px;
+  h4{
+    margin: 0;
+  }
+  .left{
+   display: flex;
+   gap: 8px
+  }
+}
+.task-item:nth-child(2n){
+  background-color: #dbecff;
+}
+
+
+.liste{
+  min-height: 50vh;
+  border: 1px solid rgb(160, 160, 160);
+  margin-bottom: 32px;
+ 
+}
+.picto-poubelle{
+  width: 24px;
+  height: 24px;
+  background-image: url('../public/poubelle.png');
+  background-size: cover;
+}
+
+.heading{
+  padding: 0 16px;
+  background-color: #0a4f7e;
+  margin-bottom: 32px;
+  color:#fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  span{
+    font-size: 42px;
+  }
+
+}
