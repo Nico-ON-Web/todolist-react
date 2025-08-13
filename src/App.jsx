@@ -42,7 +42,7 @@ function App() {
   };
 
   function removeTask(id){
-    setTasks(tasks.filter(elt=>{elt.id !== id}))
+    setTasks(tasks.filter(elt=>{return elt.id !== id}))
   }
 
   return (
